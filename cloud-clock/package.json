@@ -1,0 +1,15 @@
+{
+  "name": "the-daily-nexus-cloud-clock",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "wrangler": "4.147.0"
+  },
+  "overrides": {
+    "sharp": "0.35.5"
+  },
+  "scripts": {
+    "check": "node --check src/index.js && node --check src/schedule.js && node --check src/runner-status.js",
+    "test": "node test/schedule.test.mjs && node test/clock.test.mjs && node test/runner-status.test.mjs"
+  }
+}
